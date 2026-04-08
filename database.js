@@ -1,0 +1,1 @@
+const connectionUrl="mongodb+srv://namastenode:kih8QZDlrMp7y4Qo@namastenode.leecgsf.mongodb.net/"
